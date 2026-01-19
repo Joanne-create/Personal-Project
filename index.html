@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <link rel="stylesheet" href="index.css">
+    <title>ReadEasy</title>
+
+<body style="background-color: #EAF0F6;">
+    <h1 class="Title">Read With Ease</h1>
+    <hr class="HR">
+
+    <div class="container">
+
+        <div class="content">
+            <div class="textbox-wrapper">
+                <textarea id="text-box" class="textbox" placeholder=" Input text..."></textarea>
+            </div>
+        </div>
+
+        <div class="sidebar">
+
+
+            <div class="font-dropdown">
+                <label for="lineSpacing">Line Spacing:</label>
+                <select id="fontSelect" <option value="Arial" style="font-family: Arial;">Arial</option>
+                    <option value="Verdana" style="font-family: Verdana;">Verdana</option>
+                    <option value="'Comic Sans MS'" style="font-family: 'Comic Sans MS';">Comic Sans</option>
+                    <option value="'OpenDyslexic'" style="font-family: 'OpenDyslexic';">OpenDyslexic</option>
+                    <option value="'Tahoma'" style="font-family: Tahoma;">Tahoma</option>
+                    <option value="'Trebuchet MS'" style="font-family: 'Trebuchet MS';">Trebuchet MS</option>
+                    <option value="'Georgia'" style="font-family: Georgia;">Georgia</option>
+                    <option value="'Courier New'" style="font-family: 'Courier New';">Courier New</option>
+                </select>
+
+            </div>
+
+            <div class="fontsize-slider">
+
+                <label for="fontRange">Font Size: <span id="fontValue">16</span> px</label>
+                <input type="range" id="fontRange" min="10" max="40" value="16">
+
+            </div>
+
+            <div class="fontColor-picker">
+                <label for "fontColour">Font Color:</label>
+                <input type="color" id="fontColor">
+            </div>
+
+            <div class="line-spacing">
+                <label for="lineSpacing">Line Spacing:</label>
+                <select id="lineSpacing">
+                    <option value="1.0" selected>1.0</option>
+                    <option value="1.2">1.2</option>
+                    <option value="1.5">1.5</option>
+                    <option value="2.0">2.0</option>
+                    <option value="2.5">2.5</option>
+                    <option value="3.0">3.0</option>
+                    <option value="3.5">3.5</option>
+                </select>
+            </div>
+
+            <div class="word-spacing">
+                <label for="wordSpacing">Word Spacing:</label>
+                <select id="wordSpacing">
+                    <option value="0px" selected>0 px</option>
+                    <option value="2px">2 px</option>
+                    <option value="4px">4 px</option>
+                    <option value="6px">6 px</option>
+                    <option value="8px">8 px</option>
+                    <option value="10px">10 px</option>
+                    <option value="12px">12 px</option>
+                    <option value="14px">14 px</option>
+                </select>
+            </div>
+
+            <div class="letter-spacing">
+                <label for="letterSpacing">Letter Spacing:</label>
+                <select id="letterSpacing">
+                    <option value="0px" selected>0 px</option>
+                    <option value="2px">2 px</option>
+                    <option value="4px">4 px</option>
+                    <option value="6px">6 px</option>
+                    <option value="8px">8 px</option>
+                    <option value="10px">10 px</option>
+                    <option value="12px">12 px</option>
+                    <option value="14px">14 px</option>
+                </select>
+            </div>
+
+            <div class="fontBackground-picker">
+                <label for "BackgroundColor">Background Color:</label>
+                <input type="color" id="BackgroundColor" value="#ffffff">
+            </div>
+
+            <div class="text-to-speach">
+                <button id="speakBtn">Read Text</button>
+                <button id="stopBtn">Stop</button>
+            </div>
+
+            <div class="highlight-toggle">
+                <div id="highlight-bar"></div>
+                <label>Highlight Bar:</label>
+                <button id="toggleHighlight">Enable</button>
+            </div>
+
+
+        </div>
+
+    </div>
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>
